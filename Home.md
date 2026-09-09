@@ -4,15 +4,15 @@
 
 Mochi is a small pixel-art Linux desktop companion built to feel like a quiet little creature living on the desktop rather than a dashboard, widget, or chatbot.
 
-The project is currently in **Phase 2 — Make Mochi Feel Alive**. The focus is interaction quality, animation continuity, input reliability, and preparing a stable public alpha.
+The project is currently in **Phase 2. Making Mochi actually feel alive**. The focus is interaction quality, animation continuity, input reliability, and preparing a stable public alpha.
 
 ## What Mochi is
 
 Mochi is designed to be:
 
-- cute, expressive, and unobtrusive
+- cute, friendly, expressive, and most of all **unobtrusive**
 - lightweight enough to leave running
-- responsive to clicks, dragging, sleep/wake actions, and contextual actions
+- responsive to clicks, dragging, sleep/wake actions, and contextual actions with elegant hand drawn pixel animation
 - visually consistent pixel art with crisp nearest-neighbor rendering
 - Linux-native, with Fedora + GNOME as the primary development environment
 
